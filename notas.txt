@@ -1,18 +1,18 @@
 ﻿BITACORA DEL PROYECTO
 =====================
-Version: 3
+Version: 4 (basada en la V2 recuperada)
 Autor: IztBLack
 
 - Se crea el archivo de notas.
 - Contenido inicial del ejercicio de versionado.
 - Se agrega la seccion de objetivos.
-- Se agrega la seccion de herramientas.
+- Se recupera la V2 y se modifica para generar la V4.
 
 OBJETIVOS
 - Practicar commits.
 - Practicar etiquetas de version.
+- Practicar la recuperacion de versiones anteriores.
 
-HERRAMIENTAS
-- Git
-- GitHub
-- Visual Studio
+NOTA
+La seccion HERRAMIENTAS de la V3 no forma parte de esta version,
+porque la V4 parte del contenido de la V2.
