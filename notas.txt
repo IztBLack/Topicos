@@ -1,0 +1,7 @@
+﻿BITACORA DEL PROYECTO
+=====================
+Version: 1
+Autor: IztBLack
+
+- Se crea el archivo de notas.
+- Contenido inicial del ejercicio de versionado.
