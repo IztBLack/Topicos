@@ -1,7 +1,12 @@
 ﻿BITACORA DEL PROYECTO
 =====================
-Version: 1
+Version: 2
 Autor: IztBLack
 
 - Se crea el archivo de notas.
 - Contenido inicial del ejercicio de versionado.
+- Se agrega la seccion de objetivos.
+
+OBJETIVOS
+- Practicar commits.
+- Practicar etiquetas de version.
